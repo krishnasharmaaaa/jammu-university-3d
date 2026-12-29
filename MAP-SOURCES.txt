@@ -1,0 +1,57 @@
+University of Jammu | Campus exterior study
+Map data reviewed on 25 December 2026. Landmark review in December 2026.
+
+Map geometry © OpenStreetMap contributors, available under the Open Database
+License (ODbL) 1.0. Keep the credit and link with any copy or embed.
+https://www.openstreetmap.org/copyright
+https://www.openstreetmap.org/way/168198079
+https://opendatacommons.org/licenses/odbl/1-0/
+
+The two local map datasets are included as JSON in routes.html, inside the
+script element with the ID route-data. The survey property holds the derived
+OSM network and separately sourced reference points. The plan property
+holds the additional illustrative paths and the model locations. The OSM
+derived datasets are available under the ODbL. Reference photographs,
+the application and the 3D artwork have separate provenance.
+
+The university diagram helps identify department groups.
+https://admin.jammuuniversity.ac.in/images/popupCampusMap01.jpg
+https://www.jammuuniversity.ac.in/academics/faculties
+https://www.jammuuniversity.ac.in/sites/default/files/inline-files/Student%20Booklet.pdf#page=2
+
+Satellite imagery and the June 2023 University Road Street View panorama
+were consulted visually. The GLB contains no Google imagery. The satellite
+capture date was unavailable. The campus has changed since some views
+were taken.
+https://www.unirank.org/in/uni/university-of-jammu/map/
+https://www.google.com/maps/@?api=1&map_action=pano&pano=Hq2c-O5YwdUc6Oc6mNmNdw&heading=66
+
+The GLB and campus plan are approximate. Confirm entrances, construction
+changes and access with current signage. The Google Maps walking button
+sends the selected place names to Google Maps when activated.
+
+
+The university describes a guest house opposite Law. R20 shows the Devika
+sign. The entrance position in the model is approximate.
+https://jammuuniversity.ac.in/central-facilities/residential-facilities/guest-house
+https://jammuuniversity.ac.in/GH/Introduction
+
+The January 2026 report confirms a flag ceremony on campus. The flag behind
+the fountain follows the local description. Mast position and height are
+estimated.
+https://www.jammuuniversity.ac.in/node/9159
+
+The shortest path is calculated within the selected network. No complete
+2026 pedestrian survey was available. Walking times assume 75 m per minute.
+
+Location review on 29 December 2026
+The Law School is near Education and Psychology. Law remains opposite
+the guest house. The flag has a separate marker on the library approach.
+Three language entrances and the Library and Information Science department
+are represented separately. Shared entrances and all walks are estimates.
+https://www.google.com/maps/@?api=1&map_action=map&center=32.7199987,74.8699615&zoom=19&basemap=satellite
+https://www.google.com/maps/@?api=1&map_action=map&center=32.7188569,74.8695538&zoom=19&basemap=satellite
+https://www.jammuuniversity.ac.in/sites/default/files/inline-files/WhatsApp%20Image%202023-11-28%20at%208.31.45%20PM.pdf#page=1
+https://jammuuniversity.ac.in/sites/default/files/inline-files/Disability%20Initiatives%20Activities%202022-23_0.pdf#page=7
+https://www.jammuuniversity.ac.in/sites/default/files/Announcements/Research%20Methodology%20Workshop%2003-07%20JUne%202024.pdf#page=3
+https://www.jammuuniversity.ac.in/sites/default/files/inline-files/JAMMU%20UNIVERSITY%20TIMES%20JAN%202025.pdf#page=3

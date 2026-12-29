@@ -1,0 +1,408 @@
+[
+  {
+    "landmark": "gate",
+    "title": "Main entrance",
+    "description": "A circular island fronts the sign pavilion. Paired driveways run between stone gateposts with globe lights and striped kerbs.",
+    "references": "R60 · University Road Street View, June 2023",
+    "tier": "hero",
+    "center": [
+      0,
+      3,
+      280
+    ],
+    "distance": 37,
+    "angle": 0
+  },
+  {
+    "landmark": "guest",
+    "title": "Devika Guest House",
+    "description": "Opposite the Department of Law, look for the dark rooftop sign, broad eaves, gate lamps and covered driveway. The position along the road is approximate.",
+    "references": "R20 · University Guest House directory",
+    "tier": "hero",
+    "center": [
+      -193,
+      4,
+      191
+    ],
+    "distance": 49,
+    "angle": 3.141592653589793
+  },
+  {
+    "landmark": "flag",
+    "title": "Indian flag",
+    "description": "The tricolour stands just beyond the start of the library promenade, on the far side of the fountain as you enter campus.",
+    "references": "Local guidance · satellite comparison",
+    "tier": "hero",
+    "center": [
+      2,
+      13,
+      111
+    ],
+    "distance": 45,
+    "angle": 0
+  },
+  {
+    "landmark": "fountain",
+    "title": "Fountain Plaza",
+    "description": "From the circular fountain, follow the paved promenade past the Indian flag toward Dhanvantri Library.",
+    "references": "R58–R59 · library approach",
+    "tier": "hero",
+    "center": [
+      0.0,
+      8,
+      140.0
+    ],
+    "distance": 70,
+    "angle": 0
+  },
+  {
+    "landmark": "library",
+    "title": "Dhanvantri Library",
+    "description": "A pale modular façade and a central band of glazing terminate the tree-lined garden axis. The panel layout on the roof is approximate.",
+    "references": "R57–R58 · map A16",
+    "tier": "hero",
+    "center": [
+      6.11,
+      8,
+      -101.92
+    ],
+    "distance": 78,
+    "angle": 0
+  },
+  {
+    "landmark": "commerce",
+    "title": "Commerce and humanities",
+    "description": "Three storeys of recessed windows sit behind a tan concrete grid. White-painted central bays and the departmental signs follow the frontal photograph.",
+    "references": "R02–R04 · map A14",
+    "tier": "hero",
+    "center": [
+      122,
+      5.5,
+      34
+    ],
+    "distance": 66,
+    "angle": 3.141592653589793
+  },
+  {
+    "landmark": "auditorium",
+    "title": "Brigadier Rajinder Singh Auditorium",
+    "description": "The faceted front wraps dark upper windows over a projecting entrance canopy. The white sign and pale lower piers are visible in the lawn photograph.",
+    "references": "R01 · map E14",
+    "tier": "hero",
+    "center": [
+      122,
+      4.5,
+      73
+    ],
+    "distance": 48,
+    "angle": 0
+  },
+  {
+    "landmark": "physics",
+    "title": "Physics and Electronics",
+    "description": "Near Home Science and the Business School, two tan wings frame a deep central entrance. Paired signs, palm trunks and the red approach railing distinguish this frontage.",
+    "references": "R25, R51–R52 · map A8",
+    "tier": "hero",
+    "center": [
+      -106,
+      5,
+      -231
+    ],
+    "distance": 58,
+    "angle": 0
+  },
+  {
+    "landmark": "law",
+    "title": "Department of Law",
+    "description": "The red vertical bay rises beside three bands of windows. A paved approach crosses the lawn to the signed entry.",
+    "references": "R19 · map A1",
+    "tier": "secondary",
+    "center": [
+      -164.27,
+      5,
+      125.32
+    ],
+    "distance": 54,
+    "angle": 0
+  },
+  {
+    "landmark": "geology",
+    "title": "Geology and Geography",
+    "description": "Tall concrete fins divide the tan façade, with blue signs stacked above the entrance.",
+    "references": "R23, R26 · map A3",
+    "tier": "secondary",
+    "center": [
+      -108.07,
+      4,
+      14.26
+    ],
+    "distance": 55,
+    "angle": 0
+  },
+  {
+    "landmark": "maths",
+    "title": "Mathematics and Statistics",
+    "description": "The Mathematics entry is set between projecting piers. The schematic groups Mathematics and Statistics in the same block.",
+    "references": "R21, R24 · map A2",
+    "tier": "secondary",
+    "center": [
+      -166.67,
+      4,
+      68.02
+    ],
+    "distance": 58,
+    "angle": 0
+  },
+  {
+    "landmark": "languages",
+    "title": "Buddhist Studies, Dogri and Sanskrit",
+    "description": "The central language wing sits between the Punjabi and Urdu entrance and the Hindi and English wing. Its exact doors are estimated.",
+    "references": "R61 · A13 and map comparison",
+    "tier": "secondary",
+    "center": [
+      95,
+      4,
+      -92
+    ],
+    "distance": 40,
+    "angle": 0
+  },
+  {
+    "landmark": "punjabi",
+    "title": "Punjabi and Urdu",
+    "description": "The paired signs are at the library end of the language complex, near the Health Centre.",
+    "references": "R62 · A13 and map comparison",
+    "tier": "secondary",
+    "center": [
+      73,
+      4,
+      -121
+    ],
+    "distance": 32,
+    "angle": 0
+  },
+  {
+    "landmark": "hindi",
+    "title": "Hindi and English",
+    "description": "Look for the shared signed entrance at the end of the language complex facing the Commerce lawns. Map labels vary within the complex.",
+    "references": "R63 · A13 and map comparison",
+    "tier": "secondary",
+    "center": [
+      124,
+      4,
+      -73
+    ],
+    "distance": 35,
+    "angle": 0
+  },
+  {
+    "landmark": "computer",
+    "title": "Computer Science and IT",
+    "description": "Two splayed tan walls frame the recessed Computer Centre entrance, stepped canopies and central stair.",
+    "references": "R50 · map A9",
+    "tier": "hero",
+    "center": [
+      -78,
+      4.4,
+      -119
+    ],
+    "distance": 43,
+    "angle": 0
+  },
+  {
+    "landmark": "chemistry",
+    "title": "Chemistry",
+    "description": "A narrow glazed entry rises between plain concrete-clad wings. The photograph across the lawn establishes the entrance and central fins.",
+    "references": "R29 · map A5",
+    "tier": "secondary",
+    "center": [
+      -113,
+      4,
+      -54
+    ],
+    "distance": 63,
+    "angle": 0
+  },
+  {
+    "landmark": "botany",
+    "title": "Botany and Zoology",
+    "description": "The signed Botany entrance and aggregate wall are documented. The campus map places Zoology in the same academic block.",
+    "references": "R28 · map A4",
+    "tier": "secondary",
+    "center": [
+      -147.15,
+      4,
+      -21.06
+    ],
+    "distance": 54,
+    "angle": 0
+  },
+  {
+    "landmark": "biotech",
+    "title": "School of Biotechnology",
+    "description": "The pale front and central glazing are drawn from the photograph taken along the palm-lined entry.",
+    "references": "R33 · map A6",
+    "tier": "secondary",
+    "center": [
+      -155,
+      4,
+      -289
+    ],
+    "distance": 49,
+    "angle": 0
+  },
+  {
+    "landmark": "home",
+    "title": "Home Science",
+    "description": "A recessed glazed entry and a straight paved path lead into the signed Home Science wing.",
+    "references": "R48 · map A7",
+    "tier": "secondary",
+    "center": [
+      -170,
+      4,
+      -224
+    ],
+    "distance": 43,
+    "angle": 0
+  },
+  {
+    "landmark": "business",
+    "title": "The Business School",
+    "description": "A shaded entry interrupts a broad tan front. The tree-covered approach limits the available evidence for the adjoining wings.",
+    "references": "R00 · map A10",
+    "tier": "secondary",
+    "center": [
+      -44,
+      4,
+      -224
+    ],
+    "distance": 44,
+    "angle": 0
+  },
+  {
+    "landmark": "school",
+    "title": "The Law School",
+    "description": "The rounded building stands behind Education and Psychology near the Wadia Museum. The Department of Law is by the guest house.",
+    "references": "R41 · December 2026 map comparison",
+    "tier": "secondary",
+    "center": [
+      34,
+      4,
+      -290
+    ],
+    "distance": 44,
+    "angle": 0
+  },
+  {
+    "landmark": "administration",
+    "title": "Administration",
+    "description": "The white portico and red roof band of Block I contrast with the deep through-passage photographed at Block II. The arrangement within the mapped group is approximate.",
+    "references": "R16–R17 · map D1",
+    "tier": "secondary",
+    "center": [
+      85,
+      4,
+      180
+    ],
+    "distance": 59,
+    "angle": -0.18
+  },
+  {
+    "landmark": "examination",
+    "title": "Examination block",
+    "description": "Pale and tan wings are represented around the main examination frontage. A shared entry court follows the mapped examination group.",
+    "references": "R09, R13–R14 · map D2",
+    "tier": "secondary",
+    "center": [
+      153,
+      4,
+      206
+    ],
+    "distance": 58,
+    "angle": -0.19
+  },
+  {
+    "landmark": "health",
+    "title": "Health Centre",
+    "description": "A pale vertical surround and blue board mark the central entry in the supplied frontal view.",
+    "references": "R34 · map E7",
+    "tier": "secondary",
+    "center": [
+      46,
+      4,
+      -104
+    ],
+    "distance": 32,
+    "angle": 0
+  },
+  {
+    "landmark": "sociology",
+    "title": "Sociology and Education",
+    "description": "Education and Sociology share this building next to Psychology. The university confirms the shared block.",
+    "references": "R43 · map A11",
+    "tier": "secondary",
+    "center": [
+      13,
+      4,
+      -235
+    ],
+    "distance": 36,
+    "angle": 0
+  },
+  {
+    "landmark": "psychology",
+    "title": "Psychology",
+    "description": "The Psychology entrance is in the group beside Education and Sociology. The model shows an estimated approach to the wing.",
+    "references": "Map comparison · estimated exterior",
+    "tier": "secondary",
+    "center": [
+      49,
+      4,
+      -235
+    ],
+    "distance": 36,
+    "angle": 0
+  },
+  {
+    "landmark": "lis",
+    "title": "Library and Information Science",
+    "description": "The teaching department sits behind Dhanvantri Library. Its approach is estimated from a university photograph.",
+    "references": "R56 · University Times · January 2025",
+    "tier": "secondary",
+    "center": [
+      -11,
+      4,
+      -151
+    ],
+    "distance": 34,
+    "angle": 0
+  },
+  {
+    "landmark": "iccc",
+    "title": "ICccR and HRM",
+    "description": "The centre is near the Wadia Museum, behind the Business School. Check the entrance sign on site.",
+    "references": "Map comparison · estimated exterior",
+    "tier": "secondary",
+    "center": [
+      -3,
+      4,
+      -286
+    ],
+    "distance": 32,
+    "angle": 0
+  },
+  {
+    "landmark": "physical",
+    "title": "Directorate of Physical Education",
+    "description": "On the academic side of the stadium. The office entrance is approximate.",
+    "references": "Campus map C3 · satellite comparison",
+    "tier": "secondary",
+    "center": [
+      176,
+      4,
+      -105
+    ],
+    "distance": 39,
+    "angle": 0
+  }
+]
